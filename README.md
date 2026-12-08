@@ -1,6 +1,6 @@
 # LimeArmDash
 
-Python desktop dashboard for the [LimeArm MKII](https://github.com/EmilPtr/LimeArm-MKII) 4-DOF robotic arm: joint control, inverse kinematics, motion scripting and a live 3D view.
+The Python desktop dashboard I built to drive my [LimeArm MKII](https://github.com/EmilPtr/LimeArm-MKII) 4-DOF robotic arm: joint control, inverse kinematics, motion scripting and a live 3D view.
 
 > 📷 **Screenshot placeholder:** full dashboard window
 <!-- ![Dashboard](docs/media/dashboard.png) -->
@@ -22,28 +22,16 @@ Python desktop dashboard for the [LimeArm MKII](https://github.com/EmilPtr/LimeA
 <!-- ![Inverse kinematics](docs/media/ik.png) -->
 <!-- ![Scripting](docs/media/script.png) -->
 
-## Installation
-
-Requires Python 3 with Tkinter, and an arm running the LimeArm MKII firmware.
+## Run notes
 
 ```bash
-git clone https://github.com/EmilPtr/LimeArmDash.git
-cd LimeArmDash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install numpy matplotlib ikpy pyserial
+pip install numpy matplotlib ikpy pyserial   # inside .venv
 python app.py
 ```
 
-## Usage
+The port defaults to `/dev/ttyUSB1`. Connecting resets the board, so wait for homing to finish.
 
-1. Plug in the arm and clear its workspace. **Connecting typically resets the board, which then homes and moves.**
-2. Enter the serial port (default `/dev/ttyUSB1`; detected ports are listed beside it) and click **Connect**.
-3. Wait for homing to finish and the 3D view to show the arm's pose before sending commands.
-
-> ⚠️ Until the first telemetry arrives, the dashboard reads every joint as 0°. Pressing a claw button then would drive the arm toward its lower limits.
-
-Without a connection, the joint and IK pages still preview the target pose.
+> ⚠️ Until the first telemetry arrives, every joint reads as 0°. A claw button pressed then drives the arm toward its lower limits.
 
 ## Coordinates and limits
 
