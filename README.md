@@ -2,8 +2,7 @@
 
 The Python desktop dashboard I built to drive my [LimeArm MKII](https://github.com/EmilPtr/LimeArm-MKII) 4-DOF robotic arm: joint control, inverse kinematics, motion scripting and a live 3D view.
 
-> 📷 **Screenshot placeholder:** full dashboard window
-<!-- ![Dashboard](docs/media/dashboard.png) -->
+<img width="811" height="804" alt="image" src="https://github.com/user-attachments/assets/35e04dc4-e120-4c94-90c5-5b8b3a06576a" />
 
 > 🎥 **Video placeholder:** dashboard and arm side by side
 <!-- [![Demo video](docs/media/demo-thumbnail.jpg)](VIDEO_URL) -->
@@ -18,9 +17,9 @@ The Python desktop dashboard I built to drive my [LimeArm MKII](https://github.c
 - **Claw buttons:** open and close
 
 > 📷 **Screenshot placeholders:** Joint Control · Inverse Kinematics · Script tabs
-<!-- ![Joint control](docs/media/joints.png) -->
-<!-- ![Inverse kinematics](docs/media/ik.png) -->
-<!-- ![Scripting](docs/media/script.png) -->
+<img width="811" height="804" alt="image" src="https://github.com/user-attachments/assets/39d8c28f-b3cb-4803-ae44-1644010941c3" />
+<img width="811" height="804" alt="image" src="https://github.com/user-attachments/assets/ef0334b2-dd06-4bf4-9b83-8fcf1f65ecc3" />
+<img width="811" height="804" alt="image" src="https://github.com/user-attachments/assets/b1279866-77fe-4650-b797-b4a9c67d42c9" />
 
 ## Run notes
 
